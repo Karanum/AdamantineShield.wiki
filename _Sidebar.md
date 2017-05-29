@@ -1,9 +1,8 @@
-# Table of Contents
-
-- [[Front Page|Home]]
+# Navigation
 
 ## Setup
 
+- [[Front Page|Home]]
 - [[Getting Started]]
 - [[Configuration]]
 - [[Commands]]
