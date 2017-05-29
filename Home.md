@@ -4,7 +4,7 @@ AdamantineShield is a logging and rollback solution for Sponge. It logs several 
 
 This plugin is heavily inspired by the now inactive Bukkit plugin CoreProtect, so those who have used it will find AdamantineShield to be quite familiar.
 
-You can download AdamantineShield [here](https://github.com/Karanum/AdamantineShield/releases).  
+You can download AdamantineShield [here](https://github.com/Karanum/AdamantineShield/releases). **(Not yet though)**  
 Found an issue? Please report it on the [issue tracker](https://github.com/Karanum/AdamantineShield/issues)!
 
 ## Implementation Progress
