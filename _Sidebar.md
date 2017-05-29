@@ -2,7 +2,7 @@
 
 ## Setup
 
-- [[Front Page|Home]]
+- [[Home]]
 - [[Getting Started]]
 - [[Configuration]]
 - [[Commands]]
