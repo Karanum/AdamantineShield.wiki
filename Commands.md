@@ -1,6 +1,6 @@
 # Commands
 
-The main command for AdamantineShield is `/ashield`, but the alias `/as` is available to save time.
+The main command for AdamantineShield is `/ashield`, but the alias `/as` is available to save time. The commands listed here are available in the most recent version of AdamantineShield. If you are using an older version, some of these may not be available.
 
 Command parameters shown in `<>` are required, parameters shown in `[]` are optional.
 
@@ -41,3 +41,11 @@ Command parameters shown in `<>` are required, parameters shown in `[]` are opti
 * **Permission:** `adamantineshield.use.lookup`
 * **Usage:** `/ashield prevpage`
 * **Description:** Navigates to the previous page of your last lookup result.
+
+## Admin Commands
+
+### /ashield purge
+* **Aliases:** n/a
+* **Permission:** `adamantineshield.admin.purge`
+* **Usage:** `/ashield purge <time>`
+* **Description:** Purges all logs from the database that are older than the specified time. The time should be in a "dhms" format, e.g.: `1d12h` to delete logs older than 1 day and 12 hours. **NOTE:** This command is irreversible. The command will ask for confirmation before executing. Purged logs can **not** be restored.
