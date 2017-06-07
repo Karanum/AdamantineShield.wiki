@@ -12,21 +12,22 @@ Found an issue? Please report it on the [issue tracker](https://github.com/Karan
 ## Implementation Progress
 As AdamantineShield is still being developed, not all intended features have been implemented yet. This list will be updated as new versions are released to show which features are available. To get a sneak peek at what features are being worked on, check the [Projects](https://github.com/Karanum/AdamantineShield/projects) page.
 
-#### Currently implemented (version 0.1.1+):
+#### Currently implemented (version 0.2.0+):
 - Logging basic block changes
 - Logging water and lava flow
+- Logging container changes
 - Config options to enable/disable logging of specific actions
 - Inspector command
+- Lookup command
+- Further filtering of results
 - Automatic and manual purging of old log entries
-- Support for MySQL databases
+- Support for MySQL and H2 databases
 
 #### Not yet implemented:
+- Logging block states (e.g. block variants, item names, enchantments)
 - Logging block changes for blocks with entities (e.g. Chests, Furnaces)
-- Logging container changes
 - Logging non-volatile entity changes (e.g. Paintings, Item Frames)
-- Lookup command
 - Rollback commands
-- Further filtering of results
 - Support for other types of databases
 - Possibly more!
 
