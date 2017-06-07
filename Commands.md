@@ -48,4 +48,6 @@ Command parameters shown in `<>` are required, parameters shown in `[]` are opti
 * **Aliases:** n/a
 * **Permission:** `adamantineshield.admin.purge`
 * **Usage:** `/ashield purge <time>`
-* **Description:** Purges all logs from the database that are older than the specified time. The time should be in a "dhms" format, e.g.: `1d12h` to delete logs older than 1 day and 12 hours. **NOTE:** This command is irreversible. The command will ask for confirmation before executing. Purged logs can **not** be restored.
+* **Description:** Purges all logs from the database that are older than the specified time. The time should be in a "dhms" format, e.g.: `1d12h` to delete logs older than 1 day and 12 hours. 
+
+**NOTE:** This command is irreversible. The command will ask for confirmation before executing. Purged logs can **not** be restored.
