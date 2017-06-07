@@ -1,0 +1,37 @@
+# Filters
+
+All lookup filters come in the format `<prefix>:<argument>` (e.g.: `u:Karanum`). Different filters should be separated by a space. Some filters allow multiple arguments, in which case they should be separated by a single comma without a space.
+
+For the `u:` filter, it is possible to leave out the prefix and colon. For example, `Karanum` is the same as `u:Karanum`.
+
+This is a list of all available filters:
+
+Prefix | Description
+--- | ---
+`r` | Sets the filter radius, based on your current position.
+`u`/`c` | Filters on these player names or other causes. Add `#` in front to filter on non-player causes (e.g.: `#sheep` or `#lava`). Multiple causes should be comma-separated.
+`a` | Filters on this action types. See below for a list of action types. Accepts only a single action type. If this filter is not specified, a combination of `block` and `flow` will be used by default.
+`i` | Filters on these blocks/items. For Vanilla IDs, the "minecraft:" prefix may be omitted. Multiple IDs should be comma-separated.
+`e` | Filters on all but these blocks/items. For Vanilla IDs, the "minecraft:" prefix may be omitted. Multiple IDs should be comma-separated.
+`t` | Only shows log entries newer than the specified time. Time should be in "dhms" format.
+`b` | Only shows log entries older than the specified time. Time should be in "dhms" format.
+
+## Action Types
+These are the action types that can be used with the `a:` filter:
+
+- `block` - Shows all blocks that were placed and destroyed.
+- `+block` (or `place`) - Shows all blocks that were placed.
+- `-block` (or `destroy`) - Shows all blocks that were destroyed.
+- `container` - Shows all items that were added to or taken from containers.
+- `+container` (or `add`) - Shows all items that were added to containers.
+- `-container` (or `remove`) - Shows all items that were taken from containers.
+- `flow` - Shows all liquids that have flowed outwards.
+
+---
+
+## Examples
+These are some examples of commands that use filters to demonstrate how they can be used.
+
+- `/ashield lookup Karanum t:1d r:20` - Shows all changes made by Karanum within 20 blocks in the last 24 hours.
+- `/ashield lookup a:-container i:diamond,pixelmon:rare_candy` - Shows all Diamonds and Rare Candies (from the Pixelmon mod) that were taken from chests within the default radius.
+- `/ashield filter #enderman` - Filters all changes from the last lookup to only include those made by an Enderman.
