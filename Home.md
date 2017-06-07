@@ -34,5 +34,5 @@ As AdamantineShield is still being developed, not all intended features have bee
 ---
 
 ## Special Thanks
-- **TacticalTickler** - For the inspiration to revive this dead project
+- **TacticalTickler** and **Tootin_Scootin** - For the inspiration to revive this dead project
 - **Snootiful** - For providing their technical database expertise to further optimize AS
