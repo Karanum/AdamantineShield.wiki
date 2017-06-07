@@ -12,4 +12,16 @@ The inspector can be toggled with `/ashield inspector` (or `/as i` for short). W
 
 ## Lookup Command
 
-The lookup command can be used with `/ashield lookup` (or `/as l` for short), followed by a set of filters.
+The lookup command can be used with `/ashield lookup` (or `/as l` for short), followed by a set of filters. This will check all logs in an area around you as specified by the filters. If no radius is specified in the filters, the default radius as set in the configuration file will be used.
+
+Depending on the radius, the result of this command can be quite sizable. If many players are able to perform lookups, this can have an impact on the memory usage of the server. Always lookup responsibly!
+
+A list of all available filters can be found on the [[Filters]] page.
+
+## Lookup Filtering
+
+After performing a lookup, sometimes there are too many logs, or they show a lot of blocks and players that are uninteresting. Do you perform a new lookup with different filters? Of course not!
+
+AdamantineShield proudly presents the `/ashield filter` command (or `/as f` for short)! Use the filter command, followed by a set of filters, to remove all lines from your lookup result that do not match these filters!
+
+A list of all available filters can be found on the [[Filters]] page.
