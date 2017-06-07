@@ -12,5 +12,5 @@
 ## Usage
 
 - [[Lookup]]
-- [[Rollback]]
+- ~~Rollback~~
 - [[Filters]]
