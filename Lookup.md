@@ -8,7 +8,7 @@ The inspector can be toggled with `/ashield inspector` (or `/as i` for short). W
 
 **Left mouse button:** Checks the block change logs of the block that is currently targeted.
 
-**Right mouse button:** Checks the block in front of the block that is currently targeted. When a container such as a Chest or a Furnace is targeted, it checks the inventory change logs of that container instead.
+**Right mouse button:** Checks the block <u>in front of</u> the block that is currently targeted. When a container such as a Chest or a Furnace is targeted, it checks the inventory change logs of that container instead.
 
 ## Lookup Command
 
