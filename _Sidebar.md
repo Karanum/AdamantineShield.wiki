@@ -6,7 +6,6 @@
 - [[Getting Started]]
 - [[Configuration]]
 - [[Commands]]
-- [[Permissions]]
 
 ## Usage
 
