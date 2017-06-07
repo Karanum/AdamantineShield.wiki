@@ -6,7 +6,7 @@ There are two methods of performing a log lookup: the inspector and the lookup c
 
 The inspector can be toggled with `/ashield inspector` (or `/as i` for short). When in inspector mode, the left and right mouse buttons can be used to perform a lookup on a single block. Filters can not be applied on the initial lookup.
 
-**Left mouse button:** Checks the block change logs of the block that is currently targeted.
+**Left mouse button:** Checks the block change logs of the currently targeted block.
 
 **Right mouse button:** Checks the block <u>in front of</u> the block that is currently targeted. When a container such as a Chest or a Furnace is targeted, it checks the inventory change logs of that container instead.
 
