@@ -2,7 +2,7 @@
 
 ## Installation
 
-To install AdamantineShield, download the plugin from the [Releases page](https://github.com/Karanum/AdamantineShield/releases) (recommended version is 0.2.2 for MC 1.10.2) and place it in the mods folder of your server. 
+To install AdamantineShield, download the plugin from the [Releases page](https://github.com/Karanum/AdamantineShield/releases) (recommended version is 0.2.3 for MC 1.10.2) and place it in the mods folder of your server. 
 
 Upon starting the server, AdamantineShield will generate the configuration file and a local H2 database. Stop the server and edit the configuration file as needed. Visit the [[Configuration]] page for more information on how to do this.
 
