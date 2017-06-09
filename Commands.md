@@ -8,13 +8,13 @@ Command parameters shown in `<>` are required, parameters shown in `[]` are opti
 
 ### /ashield inspect
 * **Aliases:** `i`
-* **Permission:** `adamantineshield.use.lookup`
+* **Permission:** `adamantineshield.use.lookup.base`
 * **Usage:** `/ashield inspect`
 * **Description:** This toggles the inspector, causing left and right mouse clicks to lookup the logs of the block you interact with. Refer to the [[Lookup]] page for more information.
 
 ### /ashield lookup
 * **Aliases:** `l`
-* **Permission:** `adamantineshield.use.lookup`
+* **Permission:** `adamantineshield.use.lookup.base`
 * **Usage:** `/ashield lookup [filters]`
 * **Description:** Performs a lookup with the specified filters from your current location. Refer to the [[Lookup]] page for more information, and the [[Filters]] page for a list of available filters.
 
@@ -26,19 +26,19 @@ Command parameters shown in `<>` are required, parameters shown in `[]` are opti
 
 ### /ashield page
 * **Aliases:** `p`
-* **Permission:** `adamantineshield.use.lookup`
+* **Permission:** `adamantineshield.use.lookup.base`
 * **Usage:** `/ashield page <page>`
 * **Description:** Navigates to the specified page of your last lookup result.
 
 ### /ashield nextpage
 * **Aliases:** `next`
-* **Permission:** `adamantineshield.use.lookup`
+* **Permission:** `adamantineshield.use.lookup.base`
 * **Usage:** `/ashield nextpage`
 * **Description:** Navigates to the next page of your last lookup result.
 
 ### /ashield prevpage
 * **Aliases:** `prev`
-* **Permission:** `adamantineshield.use.lookup`
+* **Permission:** `adamantineshield.use.lookup.base`
 * **Usage:** `/ashield prevpage`
 * **Description:** Navigates to the previous page of your last lookup result.
 
