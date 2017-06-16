@@ -11,8 +11,8 @@ Prefix | Description
 `r` | Sets the filter radius, based on your current position.
 `u`/`c` | Filters on these player names or other causes. Add `#` in front to filter on non-player causes (e.g.: `#sheep` or `#lava`). Multiple causes should be comma-separated.
 `a` | Filters on this action types. See below for a list of action types. Accepts only a single action type. If this filter is not specified, a combination of `block` and `flow` will be used by default.
-`i` | Filters on these blocks/items. For Vanilla IDs, the "minecraft:" prefix may be omitted. Multiple IDs should be comma-separated.
-`e` | Filters on all but these blocks/items. For Vanilla IDs, the "minecraft:" prefix may be omitted. Multiple IDs should be comma-separated.
+`i` | Filters to include only these blocks/items in the result. For Vanilla IDs, the "minecraft:" prefix may be omitted. Multiple IDs should be comma-separated.
+`e` | Filters to exclude these blocks/items from the result. For Vanilla IDs, the "minecraft:" prefix may be omitted. Multiple IDs should be comma-separated.
 `t` | Only shows log entries newer than the specified time. Time should be in "dhms" format.
 `b` | Only shows log entries older than the specified time. Time should be in "dhms" format.
 
