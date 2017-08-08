@@ -27,11 +27,17 @@ These are the action types that can be used with the `a:` filter:
 - `-container` (or `remove`) - Shows all items that were taken from containers.
 - `flow` - Shows all liquids that have flowed outwards.
 
+## Special Filters
+There are some filters that have special effects. These must be used without a prefix, unlike the filters listed above.
+
+- `#global` - Ignores the default radius and performs the command on the entire world it is used in. Use with care!
+
 ---
 
 ## Examples
 These are some examples of commands that use filters to demonstrate how they can be used.
 
 - `/ashield lookup Karanum t:1d r:20` - Shows all changes made by Karanum within 20 blocks in the last 24 hours.
-- `/ashield lookup a:-container i:diamond,pixelmon:rare_candy` - Shows all Diamonds and Rare Candies (from the Pixelmon mod) that were taken from chests within the default radius.
+- `/ashield lookup a:-container i:diamond,pixelmon:rare_candy` - Shows all Diamonds and Rare Candies (from the late Pixelmon mod, may it rest in peace) that were taken from chests within the default radius.
+- `/ashield lookup e:stone #global` - Shows all block changes that are not Stone in the entire world. This may produce enormous results, so be careful.
 - `/ashield filter #enderman` - Filters all changes from the last lookup to only include those made by an Enderman.
