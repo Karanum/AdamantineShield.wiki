@@ -10,7 +10,7 @@ This configuration block allows you to change the database connection. For novic
 Option | Description | Default
 --- | --- | ---
 local-mode | Whether to run the database in local mode (true) or to connect to a remote database (false) | true
-type | Which type of database to use. Currently supported are 'mysql' and 'h2'. Other database types may or may not work. Is ignored when local-mode is true. | "mysql"
+type | Which type of database to use. Currently supported are 'mysql' and 'h2'. Other database types may or may not work. **Is ignored when local-mode is true.** | "mysql"
 hostname | The hostname for the remote database. | "127.0.0.1"
 port | The port for the remote database. | 3306
 database | The name of the remote database. | "AdamantineShield"
