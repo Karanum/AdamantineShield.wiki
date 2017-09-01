@@ -2,6 +2,10 @@
 
 There are two methods of performing a log lookup: the inspector and the lookup command. The inspector is only capable of checking a single block at a time, whereas the lookup command allows you to check a larger area at once, as well as specify filters to search for certain logs. Regardless of which method is used, the filter command can be used to further refine the lookup result.
 
+You can hover over a lookup result to view additional information (currently only the coordinates, but this will include block data in future versions).
+
+![Lookup info example](https://image.prntscr.com/image/_K-UiLwERNS32wrXv4azDg.png)
+
 ## Inspector
 
 The inspector can be toggled with `/ashield inspector` (or `/as i` for short). When in inspector mode, the left and right mouse buttons can be used to perform a lookup on a single block. Filters can not be applied on the initial lookup.
