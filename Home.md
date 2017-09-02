@@ -25,7 +25,7 @@ As AdamantineShield is still being developed, not all intended features have bee
 
 #### Not yet implemented:
 - Logging block states (e.g. block variants, item names, enchantments)
-- Logging block changes for blocks with entities (e.g. Chests, Furnaces)
+- Logging block entity data (e.g. Sign text, Bed colour)
 - Logging non-volatile entity changes (e.g. Paintings, Item Frames)
 - Rollback commands
 - Support for other types of databases
