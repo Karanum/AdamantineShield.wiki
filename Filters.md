@@ -30,7 +30,7 @@ These are the action types that can be used with the `a:` filter:
 ## Special Filters
 There are some filters that have special effects. These must be used without a prefix, unlike the filters listed above.
 
-- `#global` - Ignores the default radius and performs the command on the entire world it is used in. Use with care!
+- `#global` - Ignores the default radius and performs the command on the entire world it is used in. **Use with care!** Requires the `adamantineshield.target.global` permission.
 
 ---
 
