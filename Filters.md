@@ -13,7 +13,7 @@ Prefix | Description
 `a` | Filters on this action types. See below for a list of action types. Accepts only a single action type. If this filter is not specified, a combination of `block` and `flow` will be used by default.
 `i` | Filters to include only these blocks/items in the result. For Vanilla IDs, the "minecraft:" prefix may be omitted. Multiple IDs should be comma-separated.
 `e` | Filters to exclude these blocks/items from the result. For Vanilla IDs, the "minecraft:" prefix may be omitted. Multiple IDs should be comma-separated.
-`t` | Only shows log entries newer than the specified time. Time should be in "dhms" format.
+`t` | Only shows log entries newer than the specified time. Time should be in "dhms" format (e.g.: `1d`, `5h` or `1d12h30m55s`).
 `b` | Only shows log entries older than the specified time. Time should be in "dhms" format.
 
 ## Action Types
