@@ -12,7 +12,7 @@ Found an issue? Please report it on the [issue tracker](https://github.com/Karan
 ## Implementation Progress
 As AdamantineShield is still being developed, not all intended features have been implemented yet. This list will be updated as new versions are released to show which features are available. To get a sneak peek at what features are being worked on, check the [Projects](https://github.com/Karanum/AdamantineShield/projects) page.
 
-#### Currently implemented (version 0.3.2+):
+#### Currently implemented (version 0.4.0+):
 - Logging basic block changes
 - Logging water and lava flow
 - Logging container changes
