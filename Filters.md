@@ -9,7 +9,7 @@ This is a list of all available filters:
 Prefix | Description
 --- | ---
 `r` | Sets the filter radius, based on your current position.
-`u`/`c` | Filters on these player names or other causes. Add `#` in front to filter on non-player causes (e.g.: `#sheep` or `#lava`). Multiple causes should be comma-separated.
+`u`/`c` | Filters on these player names or other causes. Add `#` in front to filter on non-player causes (e.g.: `#sheep`, `#lava` or `#growth`). Multiple causes should be comma-separated.
 `a` | Filters on this action types. See below for a list of action types. Accepts only a single action type. If this filter is not specified, a combination of `block` and `flow` will be used by default.
 `i` | Filters to include only these blocks/items in the result. For Vanilla IDs, the "minecraft:" prefix may be omitted. Multiple IDs should be comma-separated.
 `e` | Filters to exclude these blocks/items from the result. For Vanilla IDs, the "minecraft:" prefix may be omitted. Multiple IDs should be comma-separated.
