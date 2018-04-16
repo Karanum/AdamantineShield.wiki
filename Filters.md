@@ -26,6 +26,8 @@ These are the action types that can be used with the `a:` filter:
 - `+container` (or `add`) - Shows all items that were added to containers.
 - `-container` (or `remove`) - Shows all items that were taken from containers.
 - `flow` - Shows all liquids that have flowed outwards.
+- `chat` - Shows all chat messages sent by players.
+- `command` - Shows all commands used by players.
 
 ## Special Filters
 There are some filters that have special effects. These must be used without a prefix, unlike the filters listed above.
