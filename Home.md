@@ -18,6 +18,8 @@ As AdamantineShield is still being developed, not all intended features have bee
 - Logging container changes
 - Logging block states (e.g. block variants, item names, enchantments)
 - Logging block entity data (e.g. Sign text, Bed colour)
+- Logging chat messages
+- Logging player commands
 - Config options to enable/disable logging of specific actions
 - Inspector command
 - Lookup command
@@ -27,8 +29,6 @@ As AdamantineShield is still being developed, not all intended features have bee
 
 #### Not yet implemented:
 - Logging non-volatile entity changes (e.g. Paintings, Item Frames)
-- Logging chat messages
-- Logging player commands
 - Logging player login/logout
 - Rollback commands
 - Support for other types of databases
